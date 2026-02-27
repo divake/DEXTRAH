@@ -1,0 +1,40 @@
+# Large asset files - download from original NVlabs repo
+dextrah_lab/assets/visdex_objects/
+dextrah_lab/assets/primitives/
+dextrah_lab/assets/scene_objects/
+dextrah_lab/assets/kuka_allegro/*.usd
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Logs
+logs/
+*.log
+
+# PDF files
+*.pdf
+
+# Environment
+.env
+.venv
+env/
+venv/
