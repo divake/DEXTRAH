@@ -4,6 +4,23 @@ dextrah_lab/assets/primitives/
 dextrah_lab/assets/scene_objects/
 dextrah_lab/assets/kuka_allegro/*.usd
 
+# Texture assets
+dextrah_lab/assets/background_imgs/
+dextrah_lab/assets/curated_table_textures/
+dextrah_lab/assets/dome_light_textures/
+dextrah_lab/assets/object_textures/
+
+# Training outputs
+dextrah_lab/rl_games/outputs/
+dextrah_lab/rl_games/logs/
+dextrah_lab/rl_games/runs/
+dextrah_lab/distillation/runs/
+
+# Checkpoints
+pretrained_ckpts/
+*.pth
+*.ckpt
+
 # Python
 __pycache__/
 *.py[cod]
